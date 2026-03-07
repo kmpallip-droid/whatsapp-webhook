@@ -1,1 +1,1 @@
-web: gunicorn --bind 0.0.0.0: webhook:app
+web: gunicorn app:app
